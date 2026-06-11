@@ -366,7 +366,7 @@ namespace detail {
     std::vector<ActorId> GetGroupTrafficLights(
         rpc::ActorId traffic_light);
 
-    std::string StartRecorder(std::string name, bool additional_data, bool stop_replayer);
+    std::string StartRecorder(std::string name, bool additional_data);
 
     void StopRecorder();
 
@@ -376,10 +376,8 @@ namespace detail {
 
     std::string ShowRecorderActorsBlocked(std::string name, double min_time, double min_distance);
 
-    std::string ReplayFile(
-        std::string name, double start, double duration,
-        uint32_t follow_id, bool replay_sensors, bool replay_weather, const geom::Transform& offset,
-        std::string map_override);
+    std::string ReplayFile(std::string name, double start, double duration,
+        uint32_t follow_id, bool replay_sensors);
 
     void SetReplayerTimeFactor(double time_factor);
 

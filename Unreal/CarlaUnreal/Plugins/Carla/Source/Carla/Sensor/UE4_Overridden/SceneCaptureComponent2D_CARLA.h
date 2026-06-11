@@ -23,8 +23,7 @@ public:
 
   USceneCaptureComponent2D_CARLA(const FObjectInitializer& = FObjectInitializer::Get());
 
-  UPROPERTY()
-  TObjectPtr<AActor> ViewActor;
+  const AActor* ViewActor;
 
 	virtual const AActor* GetViewOwner() const override;
 };

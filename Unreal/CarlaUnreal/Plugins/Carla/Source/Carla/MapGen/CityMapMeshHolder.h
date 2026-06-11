@@ -108,16 +108,16 @@ private:
 
 
   UPROPERTY()
-  TObjectPtr<USceneComponent> SceneRootComponent;
+  USceneComponent *SceneRootComponent;
 
   UPROPERTY(Category = "Map Generation", VisibleAnywhere)
   float MapScale = 1.0f;
 
   UPROPERTY(Category = "Meshes", EditAnywhere)
-  TMap<ECityMapMeshTag, TObjectPtr<UStaticMesh>> StaticMeshes;
+  TMap<ECityMapMeshTag, UStaticMesh *> StaticMeshes;
 
   UPROPERTY()
-  TMap<TObjectPtr<UStaticMesh>, ECityMapMeshTag> TagMap;
+  TMap<UStaticMesh *, ECityMapMeshTag> TagMap;
 
 
 };

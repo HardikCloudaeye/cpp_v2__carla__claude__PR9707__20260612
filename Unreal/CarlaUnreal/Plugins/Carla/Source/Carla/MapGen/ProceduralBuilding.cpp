@@ -25,11 +25,11 @@ UHierarchicalInstancedStaticMeshComponent* AProceduralBuilding::GetHISMComp(
 
   FString SMName = SM->GetName();
 
-  TObjectPtr<UHierarchicalInstancedStaticMeshComponent>* HISMCompPtr = HISMComps.Find(SMName);
+  UHierarchicalInstancedStaticMeshComponent** HISMCompPtr = HISMComps.Find(SMName);
 
   if(HISMCompPtr) return *HISMCompPtr;
 
-  UHierarchicalInstancedStaticMeshComponent* HISMComp = nullptr;
+  UHierarchicalInstancedStaticMeshComponent* HISMComp = *HISMCompPtr;
 
   // If it doesn't exist, create the component
   HISMComp = NewObject<UHierarchicalInstancedStaticMeshComponent>(this,

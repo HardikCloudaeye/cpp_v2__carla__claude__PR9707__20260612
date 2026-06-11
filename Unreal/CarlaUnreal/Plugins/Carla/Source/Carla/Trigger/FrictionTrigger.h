@@ -73,8 +73,7 @@ public:
   float Friction = 0.0f;
 
   UPROPERTY(EditAnywhere)
-  TObjectPtr<UBoxComponent> TriggerVolume;
+  UBoxComponent *TriggerVolume;
 
-  UPROPERTY()
-  TObjectPtr<const UCarlaEpisode> Episode = nullptr;
+  const UCarlaEpisode *Episode = nullptr;
 };

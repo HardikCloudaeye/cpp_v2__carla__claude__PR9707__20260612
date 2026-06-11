@@ -29,7 +29,7 @@ public:
   AProceduralMeshActor();
 
   UPROPERTY(Category = "Procedural Mesh Actor", VisibleDefaultsOnly, BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
-  TObjectPtr<UProceduralMeshComponent> MeshComponent;
+  UProceduralMeshComponent* MeshComponent;
 };
 
 UCLASS()
@@ -72,12 +72,12 @@ protected:
   float SpawnersHeight = 300.f;
 
   UPROPERTY(Category = "Spawners", EditAnywhere)
-  TArray<TObjectPtr<AVehicleSpawnPoint>> VehicleSpawners;
+  TArray<AVehicleSpawnPoint *> VehicleSpawners;
 
   UPROPERTY(EditAnywhere)
   FString OpenDriveData;
 
   UPROPERTY(EditAnywhere)
-  TArray<TObjectPtr<AActor>> ActorMeshList;
+  TArray<AActor *> ActorMeshList;
 
 };

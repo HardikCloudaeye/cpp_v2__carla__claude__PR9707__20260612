@@ -34,10 +34,8 @@ struct CARLA_API FPropParameters
   UPROPERTY(EditAnywhere, BlueprintReadWrite)
   FString Name;
 
-  // Soft reference so catalog parsing does not force-load the mesh; resolution
-  // happens in MakePropDefinition / the prop factory mesh cache.
   UPROPERTY(EditAnywhere, BlueprintReadWrite)
-  TSoftObjectPtr<UStaticMesh> Mesh;
+  UStaticMesh* Mesh = nullptr;
 
   UPROPERTY(EditAnywhere, BlueprintReadWrite)
   EPropSize Size = EPropSize::INVALID;

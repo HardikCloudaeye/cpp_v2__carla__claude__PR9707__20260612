@@ -101,14 +101,14 @@ protected:
   // TODO: AdvancedDisplay
   // Map containing the pair with the name of the mesh and the component that uses it
   UPROPERTY(BlueprintReadOnly, EditAnywhere, Category="Procedural Building|Debug")
-  TMap<FString, TObjectPtr<UHierarchicalInstancedStaticMeshComponent>> HISMComps;
+  TMap<FString, UHierarchicalInstancedStaticMeshComponent*> HISMComps;
 
   // Contains all the ChildActorComps spawned for this Actor
   UPROPERTY(BlueprintReadOnly, EditAnywhere, Category="Procedural Building|Debug")
-  TArray<TObjectPtr<UChildActorComponent>> ChildActorComps;
+  TArray<UChildActorComponent*> ChildActorComps;
 
   UPROPERTY(BlueprintReadOnly, EditAnywhere, Category="Procedural Building")
-  TObjectPtr<UStaticMeshComponent> RootSMComp = nullptr;
+  UStaticMeshComponent* RootSMComp = nullptr;
 
   /**
    *  Base Parameters

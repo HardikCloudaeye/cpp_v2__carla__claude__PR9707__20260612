@@ -98,14 +98,14 @@ protected:
 private:
 
   UPROPERTY(Category = "Traffic Light", VisibleAnywhere)
-  TArray<TObjectPtr<AWheeledVehicleAIController>> Vehicles;
+  TArray<AWheeledVehicleAIController *> Vehicles;
 
   UPROPERTY(Category = "Traffic Light", VisibleAnywhere)
   int PoleIndex = 0;
 
   UPROPERTY(Category = "Traffic Light", VisibleAnywhere)
-  TArray<TObjectPtr<ATrafficLightBase>> GroupTrafficLights;
+  TArray<ATrafficLightBase *> GroupTrafficLights;
 
   UPROPERTY(Category = "Traffic Light", EditAnywhere)
-  TObjectPtr<UTrafficLightComponent> TrafficLightComponent = nullptr;
+  UTrafficLightComponent * TrafficLightComponent = nullptr;
 };

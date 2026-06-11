@@ -25,7 +25,8 @@ public:
   // Sets default values for this actor's properties
   ATrafficLightGroup();
 
-  TArray<TObjectPtr<UTrafficLightController>>& GetControllers()
+  UFUNCTION(Category = "Traffic Group", BlueprintPure)
+  TArray<UTrafficLightController*>& GetControllers()
   {
     return Controllers;
   }
@@ -54,10 +55,10 @@ private:
   friend ATrafficLightManager;
 
   UPROPERTY(Category = "Traffic Group", VisibleDefaultsOnly, BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
-  TObjectPtr<USceneComponent> SceneComponent;
+  USceneComponent *SceneComponent;
 
   UPROPERTY(Category = "Traffic Group", EditAnywhere)
-  TArray<TObjectPtr<UTrafficLightController>> Controllers;
+  TArray<UTrafficLightController*> Controllers;
 
   UPROPERTY(Category = "Traffic Group", VisibleAnywhere)
   int CurrentController = 0;
