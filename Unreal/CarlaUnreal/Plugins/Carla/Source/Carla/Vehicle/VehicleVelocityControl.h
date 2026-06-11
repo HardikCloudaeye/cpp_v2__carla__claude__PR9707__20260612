@@ -52,10 +52,7 @@ private:
   UPROPERTY(Category = "Vehicle Velocity Control", VisibleAnywhere)
   FVector TargetVelocity;
 
-  UPROPERTY(Transient, DuplicateTransient)
-  TObjectPtr<UPrimitiveComponent> PrimitiveComponent;
-
-  UPROPERTY(Transient, DuplicateTransient)
-  TObjectPtr<AActor> OwnerVehicle;
+  UPrimitiveComponent* PrimitiveComponent;
+  AActor* OwnerVehicle;
 
 };

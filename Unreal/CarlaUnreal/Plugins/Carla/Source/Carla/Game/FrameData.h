@@ -175,7 +175,7 @@ private:
 
   void SetFrameCounter();
 
-  FCarlaActor* FindTrafficSignAt(FVector Location);
+  FCarlaActor* FindTrafficLightAt(FVector Location);
 
   void AddExistingActors(void);
 

@@ -122,7 +122,7 @@ protected:
 private:
 
   UPROPERTY()
-  TArray<TObjectPtr<UMaterial>> MaterialsFound;
+  TArray<UMaterial*> MaterialsFound;
 
   UPROPERTY()
   TArray<FSensorShader> Shaders;

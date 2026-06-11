@@ -8,7 +8,6 @@ cmake-build-*/
 __pycache__/
 
 Build/
-Build-Tests/
 Install/
 Doxygen/
 Dist/
@@ -32,7 +31,8 @@ CMakeSettings.json
 
 # Logs and core dumps
 *.log
-core
+/core
+core.[0-9]*
 
 # Script output directories
 _out*

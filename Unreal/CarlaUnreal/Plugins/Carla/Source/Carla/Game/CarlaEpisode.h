@@ -321,7 +321,7 @@ public:
     return Recorder->GetReplayer();
   }
 
-  std::string StartRecorder(std::string name, bool AdditionalData, bool StopReplayer);
+  std::string StartRecorder(std::string name, bool AdditionalData);
 
   FIntVector GetCurrentMapOrigin() const { return CurrentMapOrigin; }
 

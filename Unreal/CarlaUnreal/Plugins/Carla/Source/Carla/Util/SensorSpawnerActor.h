@@ -63,7 +63,7 @@ protected:
 
   // Root
   UPROPERTY(BlueprintReadOnly, Category="Components")
-  TObjectPtr<USceneComponent> SceneComp;
+  USceneComponent* SceneComp;
   
   // Array with sensors to spawn
   UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Config")
@@ -139,18 +139,17 @@ private:
   void DrawRadarSensorPoints() const;
 
   UPROPERTY()
-  TObjectPtr<UCarlaEpisode> CarlaEpisode;
+  UCarlaEpisode* CarlaEpisode;
 
   FTimerHandle InitialDelaySpawnTimerHandle;
 
   // Used for delayed spawn.
   FTimerHandle SpawnSensorsDelayedTimerHandle;
-
+  
   // Used for delayed spawn. Track cameras taking pictures on tick.
   TArray<FSensorTuple> SensorsToSpawnCopy;
 
   // Track cameras saving pictures on tick.
-  UPROPERTY()
-  TArray<TObjectPtr<ASensor>> SpawnedSensorsArray;
+  TArray<class ASensor*> SpawnedSensorsArray;
   
 };

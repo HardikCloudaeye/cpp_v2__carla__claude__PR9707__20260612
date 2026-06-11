@@ -27,6 +27,6 @@ public:
 
 private:
   UPROPERTY(EditAnywhere, Category="Uncenceterd PP Mesh")
-  TObjectPtr<UStaticMeshComponent> SMComp = nullptr;
+  UStaticMeshComponent* SMComp = nullptr;
 
 };

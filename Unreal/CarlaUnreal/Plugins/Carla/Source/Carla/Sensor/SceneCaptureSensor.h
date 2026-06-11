@@ -588,11 +588,11 @@ protected:
 
   /// Render target necessary for scene capture.
   UPROPERTY(VisibleAnywhere)
-  TObjectPtr<UTextureRenderTarget2D> CaptureRenderTarget = nullptr;
+  UTextureRenderTarget2D *CaptureRenderTarget = nullptr;
 
   /// Scene capture component.
   UPROPERTY(VisibleAnywhere)
-  TObjectPtr<USceneCaptureComponent2D_CARLA> CaptureComponent2D = nullptr;
+  USceneCaptureComponent2D_CARLA *CaptureComponent2D = nullptr;
 
   UPROPERTY(EditAnywhere)
   float TargetGamma = 2.4f;

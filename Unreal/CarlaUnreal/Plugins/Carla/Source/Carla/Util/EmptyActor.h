@@ -19,5 +19,5 @@ public:
 
 private:
   UPROPERTY(Category="Empty Actor", VisibleAnywhere, BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
-  TObjectPtr<USceneComponent> RootSceneComponent;
+  USceneComponent* RootSceneComponent;
 };

@@ -69,10 +69,10 @@ protected:
 public:
 
   UPROPERTY(EditAnywhere)
-  TObjectPtr<UBoxComponent> TriggerVolume;
+  UBoxComponent *TriggerVolume;
 
   UPROPERTY(BlueprintReadWrite, Category = "Traffic Routes", EditAnywhere)
-  TArray<TObjectPtr<USplineComponent>> Routes;
+  TArray<USplineComponent *> Routes;
 
   UPROPERTY(BlueprintReadWrite, Category = "Traffic Routes", EditAnywhere, EditFixedSize)
   TArray<float> Probabilities;

@@ -80,6 +80,6 @@ private:
   FString SignId = "";
 
   UPROPERTY()
-  TArray<TObjectPtr<UBoxComponent>> EffectTriggerVolumes;
+  TArray<UBoxComponent*> EffectTriggerVolumes;
 
 };

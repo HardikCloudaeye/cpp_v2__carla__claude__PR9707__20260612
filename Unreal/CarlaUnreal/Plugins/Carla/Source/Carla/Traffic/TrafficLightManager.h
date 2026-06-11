@@ -71,19 +71,18 @@ private:
 
   // Mapped references to ATrafficLightGroup (junction)
   UPROPERTY()
-  TMap<int, TObjectPtr<ATrafficLightGroup>> TrafficGroups;
+  TMap<int, ATrafficLightGroup *> TrafficGroups;
 
   // Mapped references to UTrafficLightController (controllers)
   UPROPERTY()
-  TMap<FString, TObjectPtr<UTrafficLightController>> TrafficControllers;
+  TMap<FString, UTrafficLightController *> TrafficControllers;
 
   // Mapped references to individual TrafficLightComponents
   UPROPERTY()
-  TMap<FString, TObjectPtr<USignComponent>> TrafficSignComponents;
+  TMap<FString, USignComponent *> TrafficSignComponents;
 
   // Mapped references to TrafficSigns
-  UPROPERTY()
-  TArray<TObjectPtr<ATrafficSignBase>> TrafficSigns;
+  TArray<ATrafficSignBase*> TrafficSigns;
 
   UPROPERTY(EditAnywhere, Category= "Traffic Light Manager")
   TSubclassOf<AActor> TrafficLightModel_RHT;
@@ -103,7 +102,7 @@ private:
   TMap<FString, TSubclassOf<AActor>> SpeedLimitModels;
 
   UPROPERTY(Category = "Traffic Light Manager", VisibleDefaultsOnly, BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
-  TObjectPtr<USceneComponent> SceneComponent;
+  USceneComponent *SceneComponent;
 
   UPROPERTY(EditAnywhere, Category= "Traffic Light Manager")
   bool TrafficLightsGenerated = false;

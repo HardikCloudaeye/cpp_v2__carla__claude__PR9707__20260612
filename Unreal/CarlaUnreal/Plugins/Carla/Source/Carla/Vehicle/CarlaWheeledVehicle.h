@@ -338,7 +338,7 @@ private:
   ECarlaWheeledVehicleState State = ECarlaWheeledVehicleState::UNKNOWN;
 
   UPROPERTY(Category = "CARLA Wheeled Vehicle", EditAnywhere)
-  TObjectPtr<UVehicleVelocityControl> VelocityControl;
+  UVehicleVelocityControl* VelocityControl;
 
 
   FVehicleControl LastAppliedControl;
@@ -362,7 +362,7 @@ public:
   FBox FoliageBoundingBox;
 
   UPROPERTY(Category = "CARLA Wheeled Vehicle", EditAnywhere)
-  TObjectPtr<UBoxComponent> VehicleBounds;
+  UBoxComponent *VehicleBounds;
 
   UFUNCTION()
   FBox GetDetectionBox() const;
